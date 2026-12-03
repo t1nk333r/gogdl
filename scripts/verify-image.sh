@@ -10,7 +10,7 @@
 set -euo pipefail
 
 image="${1:-gogdl:verify}"
-version="${2:-3.18}"
+version="${2:-3.21}"
 runtime_uid=1000
 
 fail() {
